@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dddb7b5e-443d-4fc8-887c-f22d71e49622" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/DataSet/Project.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000054541442" />
+      <entry key="MS500" value="1.0222507843062043" />
+      <entry key="S2" value="1.3862213974897886" />
+      <entry key="S5" value="1.6834937259709046" />
+      <entry key="S10" value="1.8267367937525683" />
+      <entry key="S30" value="1.9402711292381083" />
+      <entry key="S60" value="2.111533950598739" />
+      <entry key="M2" value="3.52116059343187" />
+      <entry key="M5" value="10.891103671165112" />
+      <entry key="M10" value="22.99915350219478" />
+      <entry key="M15" value="34.9153741675133" />
+      <entry key="M30" value="69.12734680246807" />
+      <entry key="H1" value="126.8209162610046" />
+      <entry key="H2" value="222.4092342476791" />
+      <entry key="H4" value="370.69994356675693" />
+      <entry key="D1" value="736.6054739500203" />
+      <entry key="W1" value="854.7332476677861" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.2458259259960185E-233" />
+      <entry key="S2" value="6.889736827105231E-59" />
+      <entry key="S5" value="5.87206792265074E-24" />
+      <entry key="S10" value="3.383554123380513E-12" />
+      <entry key="S30" value="3.401897504976229E-4" />
+      <entry key="S60" value="0.03705415861030585" />
+      <entry key="M2" value="0.4313763066617657" />
+      <entry key="M5" value="2.534928392028669" />
+      <entry key="M10" value="6.108379465336127" />
+      <entry key="M15" value="9.596317916217705" />
+      <entry key="M30" value="19.729833335143628" />
+      <entry key="H1" value="38.11660423744065" />
+      <entry key="H2" value="70.68349258172134" />
+      <entry key="H4" value="122.77885369176843" />
+      <entry key="D1" value="251.14849387462007" />
+      <entry key="W1" value="292.26619350378235" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6973718375141734" />
+      <entry key="MS500" value="0.9517054522718583" />
+      <entry key="S2" value="1.3639689697535666" />
+      <entry key="S5" value="1.673191229692289" />
+      <entry key="S10" value="1.8212500115753176" />
+      <entry key="S30" value="1.938668160761538" />
+      <entry key="S60" value="2.146345013198538" />
+      <entry key="M2" value="3.9443883788448373" />
+      <entry key="M5" value="13.404726140572421" />
+      <entry key="M10" value="29.079214791142174" />
+      <entry key="M15" value="44.47960043016553" />
+      <entry key="M30" value="88.81981059136903" />
+      <entry key="H1" value="164.89894908589326" />
+      <entry key="H2" value="293.0551313915997" />
+      <entry key="H4" value="493.4449527220463" />
+      <entry key="D1" value="987.7420889252464" />
+      <entry key="W1" value="1146.9974579509885" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3Mxf8qLUSXKTijGMMH7KM9oxuM6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Docutils task">
+      <module name="project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Sphinx task">
+      <module name="project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dddb7b5e-443d-4fc8-887c-f22d71e49622" name="Changes" comment="" />
+      <created>1796296983522</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796296983522</updated>
+      <workItem from="1796296985870" duration="64000" />
+      <workItem from="1796330374752" duration="452000" />
+      <workItem from="1796330956654" duration="105000" />
+      <workItem from="1796331428824" duration="1910000" />
+      <workItem from="1796337637277" duration="92000" />
+      <workItem from="1796364993326" duration="3060000" />
+      <workItem from="1796373803752" duration="150000" />
+      <workItem from="1796374048227" duration="1013000" />
+      <workItem from="1796384503785" duration="148000" />
+      <workItem from="1796384667019" duration="6182000" />
+      <workItem from="1796393421621" duration="14000" />
+      <workItem from="1796393458782" duration="313000" />
+      <workItem from="1796393938156" duration="16000" />
+      <workItem from="1796393979252" duration="2074000" />
+      <workItem from="1796401971936" duration="55000" />
+      <workItem from="1796402046874" duration="720000" />
+      <workItem from="1796440933239" duration="29000" />
+      <workItem from="1796440978416" duration="1134000" />
+      <workItem from="1796447750337" duration="21000" />
+      <workItem from="1796447787362" duration="10612000" />
+      <workItem from="1796471155566" duration="37000" />
+      <workItem from="1796471204479" duration="5754000" />
+      <workItem from="1796493497235" duration="176000" />
+      <workItem from="1796582697890" duration="12330000" />
+      <workItem from="1796595517193" duration="11000" />
+      <workItem from="1796595542003" duration="188000" />
+      <workItem from="1796596016587" duration="91000" />
+      <workItem from="1796596126433" duration="2595000" />
+      <workItem from="1796599332947" duration="31000" />
+      <workItem from="1796599417066" duration="354000" />
+      <workItem from="1796599969887" duration="8000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
